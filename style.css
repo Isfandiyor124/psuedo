@@ -1,0 +1,93 @@
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+    
+
+nav{
+    display: flex;
+    gap: 50px;
+}
+a{
+    text-decoration: none;
+    font-weight: 900;
+    color: black;
+}
+.box{display: flex;
+align-items: center; justify-content: space-around;}
+
+.box div{width: 440px; }
+.box h1{font-weight: 700; font-size: 45px;}
+.box button{width: 197px; height: 49px;
+background-color: #458FF6;
+border-radius: 30px;
+color: white;
+border: none;
+
+}
+.box2{text-align: center;}
+
+.text{
+    width: 952px;
+    margin: auto;
+}
+
+.cards div{background-color: #E7E7E7;
+width: 300px;
+
+border-radius: 30px;
+text-align: start;
+padding: 50px;
+
+
+}
+.cards{display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 50px
+    ;
+
+
+
+}
+a:hover{
+    color: black;
+}
+a{color: #E7E7E7;}
+button:active{
+    background-color: red;
+}
+
+.cards div:hover{
+    background-color: #458FF6;
+    color: white   }
+
+    .buy2{color: #458FF6;
+    background-color: white;
+   border: 2px solid #458FF6;
+   border-radius: 55px;
+   margin-top: 45px;
+    
+    width: 200px;
+    height: 56px;
+    }
+
+
+ .cover{
+    width: 380px;
+
+ }
+ .cover1{
+  display: flex;
+  justify-content: space-around;
+ 
+ }
+
+ 
+
+
+
+
+ 
+    
